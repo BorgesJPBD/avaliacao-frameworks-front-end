@@ -11,7 +11,7 @@ export default function Cabecalho() {
   return (
     <header className="cabecalho">
       <Link href="/" className="cabecalho-titulo">
-        Prova · Framework Front
+          Avaliação · Frameworks Front-end
       </Link>
 
       {!naInicial && (

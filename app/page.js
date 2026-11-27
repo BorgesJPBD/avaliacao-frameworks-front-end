@@ -11,7 +11,7 @@ const questoes = [
 export default function Home() {
   return (
     <main style={{ maxWidth: 720, margin: "0 auto", padding: 24, fontFamily: "sans-serif" }}>
-      <h1>Prova – Framework Front-end</h1>
+      <h1>Avaliação – Frameworks Front-end</h1>
       <p>Next.js 16 · App Router · JavaScript</p>
 
       <nav aria-label="Questões práticas">
